@@ -1,0 +1,109 @@
+header{
+    background-color: black;
+    padding: 0px 100px;
+    font-family: sans-serif;
+    font-size: small;
+    border-radius: 5px;
+}
+.riv1{
+    display: flex;
+    color: white;
+    gap: 5px;
+    justify-content: space-between;
+}
+.riv2{
+    display: flex;
+    gap: 30px;
+     align-items: center;  
+}
+.logo img{
+    padding-top: 5px;
+    padding-bottom: 5px;
+    align-items: center;
+}
+.h2{
+    text-align: center;
+    margin: 184px 348px;
+    font-size:90px;
+    font-family: sans-serif;
+}
+.riv3{
+    margin-top: 114px;
+    margin-left: 140px;
+    display: flex;
+    gap: 30px;
+    margin-right: 100px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+.riv4{
+   
+display: flex;
+justify-content: space-around;
+margin-left: 100px;
+margin-right: 100px;
+
+
+}
+.h3{
+    font-size: xx-large;
+    font-family: sans-serif;
+}
+.riv5{
+    display: flex;
+    justify-content: space-around ;
+    margin-left: 100px;
+margin-right: 100px;
+}
+.text9{
+    color: rgb(179, 175, 175);
+    font-family: sans-serif;
+    font-size: small;
+}
+.riv6{
+     margin-top: 50px;
+    margin-left: 140px;
+    display: flex;
+    gap: 30px;
+    margin-right: 100px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+.riv7{
+    display: flex;
+justify-content: space-around;
+margin-left: 100px;
+margin-right: 100px;
+}
+.riv8{
+     display: flex;
+    justify-content: space-around ;
+    margin-left: 100px;
+margin-right: 100px;
+}
+footer{
+    background-color: black;
+    padding: 0px 100px;
+    font-family: sans-serif;
+    font-size: small;
+    border-radius: 5px;
+}
+.riv9{
+    margin-top: 102px;
+    display: flex;
+    color: white;
+    gap: 5px;
+    justify-content: space-between;
+}
+.riv10{
+    display: flex;
+    gap: 30px;
+     align-items: center;  
+}
+
+
+    
+
+
+
+
